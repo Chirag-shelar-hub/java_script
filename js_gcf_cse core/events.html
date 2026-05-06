@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Event Handling in JS</title>
+</head>
+<body onload="pageloaded()">
+
+    <h2 onmouseover="hoverTitle(this)" onmouseout="onmouseoutTitle(this)">Javascript Event Handling Demo</h2>
+    <script>
+        function pageloaded(){
+            alert("Welcome to the Event Handling Demo! Page loaded successfully");
+        }
+        function hoverTitle(element){
+            element.style.color ="blue";
+            element.style.fontWeight ="bold";
+        }
+        function onmouseoutTitle(element) {
+            element.style.color ="";
+            element.style.fontWeight ="";
+        }
+        function onfocusfield(element){
+            element.style.backgroundColor ="lightblue";
+        }
+        function onblurfield(element){
+            element.style.backgroundColor ="white";
+        }
+    </script>
+
+<!--- //feature                        concept
+ page load alert               onload event
+ input highlights               onfocus and onblur events
+ live typing check              onkeyup
+ restrict input to Number       onkeypress
+ dropdown change alert          onchange
+ button click alert             onclick always written inb input tag
+ hover effect                   onmouseover and onmouseout
+ form validation and submit     onsubmit
+ -->
+
+</body>
+</html>
